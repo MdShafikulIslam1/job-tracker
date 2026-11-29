@@ -74,3 +74,101 @@ Role
 - The pool targets people affected by layoffs; I'm currently employed at LevelAxis. Be ready to explain why I'm looking.
 - Shared current salary (28000 BDT) and expected salary as Negotiable: decide a target number before any call.
 - Notice given as immediate while employed: check my real notice period at LevelAxis before accepting an offer.",Submitted by user. ZeuZ will reach out if a role matches.
+20261129-kake-sfse,li-4491303236,2026-11-29,Company website (via LinkedIn),Kake,Senior Full Stack Engineer (Node/React) - Remote,https://kake.co/jobs/senior-full-stack-engineer-node-react-24d7dfc3858e,Not stated,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,"Competitive, paid in USD (not stated)","Full Name: Md. Shafikul Islam
+Email: mdshafikuli421@gmail.com
+Location: Bangladesh
+LinkedIn: https://www.linkedin.com/in/shafikul-islam-web-dev
+Resume / CV: Shafikul_Full_Stack_Developer.pdf
+Front-end experience (React): Intermediate (2-5 years, comfortable building and maintaining UIs)
+Node.js backend experience: Strong experience (build and maintain APIs regularly)
+Fullstack comfort (React + Node): Comfortable, but stronger on the back-end
+How was this application prepared?: An AI assistant is submitting it for me
+Optional story questions: left blank","About
+Kake is a remote-first global community of senior engineers (45,000+ engineers, 55+ countries) placed with Fortune 500 and fast-growing companies.
+
+What you'll build and own
+- Ship features end-to-end across Node.js backends and React frontends
+- Design and version REST or GraphQL APIs
+- Architecture decisions: data modelling, service boundaries, event-driven design
+- Relational and NoSQL data stores
+- Well-tested code and observability
+
+Core Requirements
+- 5+ years in software engineering with Node.js and React
+- REST/GraphQL API design and versioning
+- Git workflows, CI/CD, cloud (GCP, AWS or Azure)
+- SQL plus NoSQL (MongoDB)
+- Excellent English, independent remote work
+
+Nice-to-Have
+- AI-assisted development (Claude Code, Cursor, Copilot)
+- E-commerce, payments, video platforms
+- US timezone overlap: 6-7h daily PST
+
+Benefits
+- Pay in USD, fully remote, Better Me Fund","- Asks 5+ years; I have 3+. Senior title.
+- Needs 6-7 hours daily overlap with US Pacific time (late evening to early morning in Dhaka).
+- Contract; check pay and terms vs my LevelAxis job.
+- Fit about 60/100.",Submitted by AI assistant with user's approval. Confirmation page shown; check email for link to complete Kake profile.
+20261129-sheba-fsse,,2026-11-29,LinkedIn Easy Apply,Sheba Technologies Limited,Full-Stack Software Engineer (UI and Backend),https://www.linkedin.com/jobs/view/4490293766/,Not stated,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,Not stated,"Email: mdshafikuli421@gmail.com
+Phone: +880 1974297726
+Resume / CV: Shafikul_Full_Stack_Developer.pdf
+What is your salary expectation?: 40000","Location: Dhaka, on-site, full-time
+
+Key Areas of Proficiency
+- Frontend: React.js, JavaScript/TypeScript, Material UI, HTML/CSS, REST API integration
+- Backend: Node.js (Express), Golang, REST API design; Python a plus
+- Data: MongoDB; OpenSearch, ClickHouse exposure
+- Identity and Security: OAuth 2.0/OIDC, SSO (Auth0, Cognito), JWT, RBAC, OWASP Top 10
+- Cloud: AWS (ECS/Fargate, EKS, Lambda, S3, CloudFront, KMS, Secrets Manager)
+- DevOps: Docker, Kubernetes, GitHub Actions, OpenTelemetry
+- AI: product features on LLM APIs (Anthropic, OpenAI, Bedrock) and agent frameworks","- Golang, Kubernetes, OpenSearch/ClickHouse and OIDC/SSO providers not in my profile.
+- Salary entered 40000 BDT (form required a number); may be low for this role - be ready to negotiate.
+- On-site in Dhaka.",Submitted via LinkedIn Easy Apply by AI assistant with user's approval. Company follow unticked.
+20261129-fieldnation-staff,,2026-11-29,LinkedIn Easy Apply,Field Nation,Staff Software Engineer,https://www.linkedin.com/jobs/search/?keywords=Field%20Nation%20Staff%20Software%20Engineer,Not stated,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,Not stated,"Email: mdshafikuli421@gmail.com
+Phone: +880 1974297726
+Resume / CV: Shafikul_Full_Stack_Developer.pdf","Location: Dhaka, hybrid, full-time
+
+Stack
+- Backend: PHP, MySQL, increasingly Node.js and Golang microservices via REST
+- Frontend: React and Redux
+
+Requirements
+- 7+ years of software development experience
+- Strong JavaScript, React, Redux; clean HTML/CSS (LESS/SASS a plus)
+- Backend web experience: PHP, JavaScript, Node.js, Golang
+- Advanced SQL (MySQL and PostgreSQL)
+- REST APIs, microservices, event-driven architecture
+- Legacy codebases: refactoring and sunsetting
+- Working with offshore teams a plus","- Asks 7+ years; I have 3+. Staff level - long shot.
+- PHP and Golang not in my profile.
+- Hybrid in Dhaka.",Submitted via LinkedIn Easy Apply by AI assistant with user's approval. Partial match accepted by user.
+20261129-altura-sfce,,2026-11-29,"Company website (Nodi, via LinkedIn)",Altura,Senior Full Stack & Cloud Engineer,https://app.nodi.global/jobs/public/f29fa099-1219-4562-95a6-57238b227792,Not stated,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,"USD 3,000 total for 12-week contract","Legal Name: Md. Shafikul Islam
+Email: mdshafikuli421@gmail.com
+Phone: +880 1974 297726
+Resume / CV: Shafikul_Full_Stack_Developer.pdf
+LinkedIn Profile: https://www.linkedin.com/in/shafikul-islam-web-dev
+Consent to store and process data for this application: yes
+Job alert emails from Nodi: no","About the Role
+Contract (12 weeks), remote, open to India, Pakistan, Bangladesh. Build and deploy a multi-tenant SaaS analytics platform.
+
+Responsibilities
+- React, TypeScript, Node.js or Python application
+- Authentication, RBAC, secure multi-tenant access
+- KPI dashboards, conversational AI chat, real-time alerts, drag-and-drop dashboards, forecasting
+- PDF/CSV exports
+- GCP with Terraform: Cloud Run, Cloud SQL, Redis, IAM, Secret Manager
+- CI/CD, monitoring, backups
+
+Requirements
+- 5+ years full-stack
+- React, TypeScript, Node.js or Python
+- Production SaaS, REST, SQL, WebSockets, visualization libraries
+- Auth, RBAC, tenant isolation
+- GCP, Terraform, Docker, CI/CD
+
+Contract Terms
+- 12 weeks, USD 3,000 total, paid 20/30/30/20 on milestones","- Asks 5+ years; I have 3+.
+- GCP and Terraform not in my profile (I use AWS).
+- Fixed USD 3,000 for 12 weeks of full-scope work - check whether it fits alongside LevelAxis.
+- Strong match on multi-tenant SaaS, RBAC, auth, React/TS/Node.",Submitted by AI assistant with user's approval. Confirmation shown; copy sent to email.
