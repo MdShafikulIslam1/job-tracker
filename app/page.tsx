@@ -3,17 +3,37 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import {
   Application,
+  DAILY_TARGET,
   SHEET_EDIT_URL,
   StatusKey,
   bulletLines,
+  categoryOf,
   fetchApplications,
   fieldPairs,
   safeHttps,
   statusKey,
+  todayDhaka,
 } from "@/lib/sheet";
 
 type Filter = "all" | StatusKey;
 const FILTERS: Filter[] = ["all", "applied", "shortlisted", "interview", "offer", "closed"];
+
+type DateFilter = "all" | "today" | "yesterday" | "7d" | "date";
+const DATE_FILTERS: { key: DateFilter; label: string }[] = [
+  { key: "all", label: "All dates" },
+  { key: "today", label: "Today" },
+  { key: "yesterday", label: "Yesterday" },
+  { key: "7d", label: "Last 7 days" },
+];
+
+function matchesDate(a: Application, f: DateFilter, picked: string): boolean {
+  const d = (a.date_applied || "").slice(0, 10);
+  if (f === "all") return true;
+  if (f === "today") return d === todayDhaka();
+  if (f === "yesterday") return d === todayDhaka(-1);
+  if (f === "7d") return d >= todayDhaka(-6) && d <= todayDhaka();
+  return !!picked && d === picked;
+}
 
 export default function Home() {
   const [apps, setApps] = useState<Application[]>([]);
@@ -22,6 +42,13 @@ export default function Home() {
   const [loadedAt, setLoadedAt] = useState<Date | null>(null);
   const [filter, setFilter] = useState<Filter>("all");
   const [query, setQuery] = useState("");
+  const [dateFilter, setDateFilter] = useState<DateFilter>("all");
+  const [pickedDate, setPickedDate] = useState("");
+  const [today, setToday] = useState("");
+
+  useEffect(() => {
+    setToday(todayDhaka());
+  }, [loadedAt]);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -42,13 +69,18 @@ export default function Home() {
 
   const count = (k: StatusKey) => apps.filter((a) => statusKey(a.status) === k).length;
 
+  const todayApps = apps.filter((a) => today && (a.date_applied || "").slice(0, 10) === today);
+  const todayTech = todayApps.filter((a) => categoryOf(a) === "tech").length;
+  const todayGovt = todayApps.filter((a) => categoryOf(a) === "govt").length;
+
   const shown = useMemo(() => {
     const q = query.toLowerCase().trim();
     return apps
+      .filter((a) => matchesDate(a, dateFilter, pickedDate))
       .filter((a) => filter === "all" || statusKey(a.status) === filter)
       .filter((a) => !q || `${a.organization} ${a.position}`.toLowerCase().includes(q))
       .sort((a, b) => (b.date_applied || "").localeCompare(a.date_applied || ""));
-  }, [apps, filter, query]);
+  }, [apps, filter, query, dateFilter, pickedDate]);
 
   return (
     <div className="wrap">
@@ -70,6 +102,27 @@ export default function Home() {
           </a>
         </div>
       </header>
+
+      <section className="today" aria-label="Today's target">
+        <div className="today-head">
+          <h2>Today</h2>
+          <span className="mono">{today}</span>
+          <button
+            type="button"
+            className="link-btn"
+            onClick={() => {
+              setDateFilter("today");
+              setFilter("all");
+            }}
+          >
+            Show today&apos;s applications →
+          </button>
+        </div>
+        <div className="targets">
+          <Target label="Tech jobs" done={todayTech} goal={DAILY_TARGET.tech} />
+          <Target label="Government jobs" done={todayGovt} goal={DAILY_TARGET.govt} />
+        </div>
+      </section>
 
       <section className="stats" aria-label="Applications by status">
         <Stat value={apps.length} label="Total" />
@@ -102,6 +155,35 @@ export default function Home() {
         />
       </div>
 
+      <div className="filters" role="group" aria-label="Filter by date applied">
+        {DATE_FILTERS.map((d) => (
+          <button
+            key={d.key}
+            type="button"
+            className="chip"
+            aria-pressed={dateFilter === d.key}
+            onClick={() => setDateFilter(d.key)}
+          >
+            {d.label}
+          </button>
+        ))}
+        <label className="date-pick">
+          <span>Pick a date</span>
+          <input
+            id="date-picker"
+            type="date"
+            value={pickedDate}
+            onChange={(e) => {
+              setPickedDate(e.target.value);
+              setDateFilter(e.target.value ? "date" : "all");
+            }}
+          />
+        </label>
+        <span className="notice">
+          {shown.length} shown
+        </span>
+      </div>
+
       <main className="list">
         {error ? (
           <div className="empty">
@@ -122,6 +204,26 @@ export default function Home() {
       </main>
 
       {loadedAt && <p className="notice">Last loaded {loadedAt.toLocaleString()}</p>}
+    </div>
+  );
+}
+
+function Target({ label, done, goal }: { label: string; done: number; goal: number }) {
+  const pct = Math.min(100, Math.round((done / goal) * 100));
+  const met = done >= goal;
+  return (
+    <div className={`target${met ? " met" : ""}`}>
+      <div className="target-top">
+        <span>{label}</span>
+        <b>
+          {done}
+          <small> / {goal}</small>
+        </b>
+      </div>
+      <div className="bar" role="progressbar" aria-valuenow={done} aria-valuemin={0} aria-valuemax={goal}>
+        <i style={{ width: `${pct}%` }} />
+      </div>
+      <span className="target-note">{met ? "Target met" : `${goal - done} to go`}</span>
     </div>
   );
 }
