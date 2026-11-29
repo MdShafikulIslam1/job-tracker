@@ -296,3 +296,47 @@ Knowledge and Experience
 - Their main stack is likely C#/.NET; mine is TypeScript/Node.js.
 - TDD/pair programming not shown on my CV.
 - Only LevelAxis was added as experience in the form; earlier jobs are on the attached CV.",User passed the SmartRecruiters CAPTCHA; AI assistant filled and submitted with user's approval. 'Application submitted!' shown; confirmation email to follow.,tech
+20261130-rns-fsse3,,2026-11-30,Email (via Facebook post),RNS Careers (client: Canadian-Bangladeshi tech company),Full Stack Software Engineer (Level 3),Facebook saved post 'Job apply' (Career Launchpad / Nishan Hossain) - apply email jobsrns@rnscareers.com,Not stated,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,"BDT 80,000 - 100,000/month","To: jobsrns@rnscareers.com
+Subject: Application for Full Stack Software Engineer (Level 3)
+Attachment: Shafikul_Full_Stack_Developer.pdf
+Body: Applying for the Node.js track; 3+ years; Node.js, NestJS, React, Next.js, PostgreSQL, Docker, CI/CD; LevelAxis HRMS (payroll, JWT, RBAC, refresh-token rotation, TOTP MFA, IP whitelisting); SM Technology Redis caching (-15% DB load), microservices on AWS, led team of 4; AI features with OpenAI API, LangChain, Pinecone. Phone, LinkedIn, GitHub, portfolio.","Location: Mohakhali DOHS, Dhaka (onsite/hybrid), full-time, 4 vacancies, 3+ years, 5-day week
+Stack (any one): Java/Spring Boot + React/Next.js/PostgreSQL/Docker, or Node.js/NestJS + React/Next.js/PostgreSQL/Docker; GCP a plus
+Responsibilities: full-stack design/build/deploy; AI features with LLM APIs, tool calling, embeddings, RAG; architecture discussions; OAuth 2.0, JWT, SSO, OWASP; code reviews; mentoring juniors
+Requirements: CS degree or related; Git, CI/CD, Docker; LLM/RAG experience; strong Bangla and English
+Benefits: festival and performance bonuses, health insurance, AI subscriptions, flexible work, food and mobile allowances","- Very strong stack match (Node.js track).
+- RAG/embeddings: I have LangChain + Pinecone; be ready with a concrete example.
+- SSO/OAuth 2.0 and GCP not shown on my CV.
+- Degree is Chemistry, not CS.",Sent from Gmail by AI assistant with user's approval; 'Message sent'.,tech
+20261130-march-se,,2026-11-30,Email (via Facebook post),March Robotics,Software Engineer,Facebook saved post 'Job apply' (Syeda Sumiha Jahan) - apply email march.robotics.it@gmail.com,Not stated,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,Not stated,"To: march.robotics.it@gmail.com
+Subject: Application for Software Engineer
+Attachment: Shafikul_Full_Stack_Developer.pdf
+Body: 3+ years with Node.js, Next.js, TypeScript, PostgreSQL; LevelAxis HRMS payroll/attendance/leave/loans matches their HR & Payroll product; SQL design and Redis caching; project details list (LevelAxis, SM Technology, portfolio, GitHub); honest note that Laravel, C#/ASP.NET and biometric hardware are new to me.","Products: HR & Payroll, POS, Hospital, Inventory, School management systems
+Skills: Laravel, PHP, Node.js, Next.js, C#, ASP.NET; SQL design and query optimization (MS SQL/MySQL/PostgreSQL); biometric attendance and POS hardware integration
+Experience: 3+ years
+Apply: CV + portfolio/project details by email","- HR & Payroll domain is a direct match with LevelAxis.
+- Laravel/PHP, C#/ASP.NET and biometric device integration not in my profile.",Sent from Gmail by AI assistant with user's approval; 'Message sent'.,tech
+20261130-egen-node,,2026-11-30,Google Form (via Facebook post),eGeneration,Node.js Backend Developer (Mid Level),https://forms.gle/wCmQMTK7CcNbJnAX6,17 Dec 2026,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,Market competitive,"Email (Google account recorded): mdshafikuli421@gmail.com
+Candidates Name: Md. Shafikul Islam
+E-mail Address: mdshafikuli421@gmail.com
+Contact Number: 01974297726
+Current Salary (BDT): 28000
+Years of Exp.: 3+
+Expected Salary (BDT): Negotiable
+Notice Period (Days): 0
+CV: Shafikul_Full_Stack_Developer.pdf (from Google Drive)","Location: Dhaka, office, full-time; 3-5 years; 1 vacancy
+Responsibilities: Node.js/TypeScript backend services, REST APIs and microservices, PostgreSQL/MySQL with MongoDB and Redis, third-party and messaging integrations, tests, production incidents, performance, code reviews, documentation
+Skills: strong Node.js async, Express or Fastify, microservices, SQL, Redis, Git, testing; TypeScript preferred; messaging systems a plus
+Benefits: provident fund, 2-day weekend, 2 festival bonuses","- Very strong match (Node.js, Express, PostgreSQL, Redis, microservices).
+- Messaging systems and Fastify not shown on my CV.",Submitted by AI assistant with user's approval; form showed 'Thank you for your interest'.,tech
+20261130-egen-fe,,2026-11-30,Google Form (via Facebook post),eGeneration,"React.js, Next.js - Frontend Developer (Mid Level)",https://forms.gle/u1ya6ANdVfrvMVQM7,17 Dec 2026,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,Market competitive,"Candidates Name: Md. Shafikul Islam
+E-mail Address: mdshafikuli421@gmail.com
+Contact Number: 01974297726
+Years of Exp.: 3+
+Current Salary (BDT): 28000
+Expected Salary (BDT): Negotiable
+Notice Period (Days): 0
+CV: Shafikul_Full_Stack_Developer.pdf (from Google Drive)","Location: Dhaka, office, full-time; 3-5 years; 1 vacancy
+Responsibilities: React/Next.js/TypeScript apps, reusable components, Figma to UI, REST APIs and state (Redux/Zustand/TanStack Query), performance/SEO, AI-assisted coding with review, tests, code reviews
+Skills: JS, TS, React, Next.js, HTML5, CSS3, Tailwind; Git; Copilot/Claude Code/ChatGPT; Jest/Vitest/RTL a plus; Docker/CI/CD/Node.js a plus","- Good match (React, Next.js, TypeScript, Tailwind, Redux Toolkit, Claude Code).
+- Frontend-only role; my strength is backend. Testing libraries not shown on CV.
+- Same company as the Node.js application.",Submitted by AI assistant with user's approval; form showed 'Thank you for your interest'. Also applied to their Node.js role.,tech
