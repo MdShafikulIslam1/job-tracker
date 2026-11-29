@@ -172,3 +172,23 @@ Contract Terms
 - GCP and Terraform not in my profile (I use AWS).
 - Fixed USD 3,000 for 12 weeks of full-scope work - check whether it fits alongside LevelAxis.
 - Strong match on multi-tenant SaaS, RBAC, auth, React/TS/Node.",Submitted by AI assistant with user's approval. Confirmation shown; copy sent to email.
+20261129-nsl-sfse,,2026-11-29,Email,Next Solution Lab,Senior Full Stack Engineer,https://www.nextsolutionlab.com/jobdetails/18,Not stated,0,n/a,,full-stack (sent as senior_full_stack_engineer_3_shafikul.pdf),applied,,Negotiable depending on experience & skills,"To: recruit@nextsolutionlab.com
+Subject: Senior Full Stack Engineer – November 2026
+Attachment: senior_full_stack_engineer_3_shafikul.pdf (CV named as the post requires)
+Body: Short cover note - 3+ years with TypeScript, Node.js (NestJS, Express), Next.js/React, PostgreSQL, MongoDB, Prisma/Mongoose; LevelAxis multi-tenant HRMS (payroll, JWT, RBAC, refresh-token rotation, TOTP MFA); SM Technology Redis caching (-15% DB load), microservices on AWS with Docker, led backend team of 4; AI with OpenAI, LangChain, Pinecone. Phone, LinkedIn, GitHub, portfolio links.","Location: Mirpur DOHS, Dhaka (on-site), full-time, 5+ years
+
+Key Responsibilities
+- Frontend: React (Hooks, Redux/Zustand), Next.js, TypeScript, Core Web Vitals, accessibility, Jest/Cypress
+- Backend: REST and GraphQL APIs with Node.js (Express/NestJS) and Python (FastAPI); JWT/OAuth, Redis caching
+- Databases: PostgreSQL and MongoDB, query optimization, Prisma, Mongoose
+- Cloud & DevOps: AWS, CI/CD (GitHub Actions, Jenkins), Docker, Kubernetes, Terraform/AWS CDK
+- System design: microservices, API gateways, message queues; mentoring juniors
+
+Preferred
+- Open-source contributions, startup experience, AI/ML integration
+
+Benefits
+- Two festival bonuses, annual performance bonus, increment, paid leave, training, 2-day weekend, breakfast and subsidized lunch","- Asks 5+ years; I have 3+.
+- Python/FastAPI, GraphQL, Kubernetes, Terraform and message queues not in my profile.
+- Strong match: Next.js, NestJS, Prisma, PostgreSQL, MongoDB, Redis, JWT, AWS, Docker, AI integration.
+- On-site in Mirpur DOHS.",Applied by email from mdshafikuli421@gmail.com by AI assistant with user's approval; Gmail showed 'Message sent'.
