@@ -1,0 +1,94 @@
+// Where the tracker data lives: the "Job Application Tracker" Google Sheet.
+// The sheet must be shared as "Anyone with the link can view" for this public site to read it.
+export const SHEET_ID = "11ypAdhmu-pS7KjbUDXYj1c1gdKbBrmlVniO0QMm7I7k";
+
+export const SHEET_EDIT_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/edit`;
+
+// gviz CSV endpoint allows browser (CORS) reads. headers=1 keeps row 1 as the only header row.
+export const SHEET_CSV_URL =
+  process.env.NEXT_PUBLIC_SHEET_CSV_URL ||
+  `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&headers=1`;
+
+export type Application = Record<string, string>;
+
+export type StatusKey = "applied" | "shortlisted" | "interview" | "offer" | "closed";
+
+export function statusKey(s: string | undefined): StatusKey {
+  const v = (s || "").toLowerCase().trim();
+  if (v === "applied" || v === "shortlisted" || v === "interview" || v === "offer") return v;
+  return v ? "closed" : "applied";
+}
+
+export function parseCSV(text: string): string[][] {
+  const out: string[][] = [];
+  let row: string[] = [];
+  let field = "";
+  let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"') {
+        if (text[i + 1] === '"') {
+          field += '"';
+          i++;
+        } else quoted = false;
+      } else field += c;
+    } else if (c === '"') quoted = true;
+    else if (c === ",") {
+      row.push(field);
+      field = "";
+    } else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[i + 1] === "\n") i++;
+      row.push(field);
+      out.push(row);
+      row = [];
+      field = "";
+    } else field += c;
+  }
+  if (field !== "" || row.length) {
+    row.push(field);
+    out.push(row);
+  }
+  return out.filter((r) => r.some((x) => x.trim() !== ""));
+}
+
+export function toApplications(csv: string): Application[] {
+  const [header, ...rows] = parseCSV(csv.replace(/^﻿/, ""));
+  if (!header) return [];
+  const keys = header.map((h) => h.trim());
+  return rows
+    .map((r) => Object.fromEntries(keys.map((k, i) => [k, (r[i] || "").trim()])))
+    .filter((a) => a.id || a.organization || a.position);
+}
+
+export async function fetchApplications(): Promise<Application[]> {
+  const res = await fetch(SHEET_CSV_URL, { cache: "no-store" });
+  if (!res.ok) throw new Error(`Sheet request failed (${res.status})`);
+  const text = await res.text();
+  if (!/^﻿?"?id"?,/.test(text.trim())) {
+    throw new Error("The sheet is not shared publicly yet");
+  }
+  return toApplications(text);
+}
+
+// "Field: value" lines -> pairs. A line that doesn't start a new "Label:" belongs to the previous value.
+export function fieldPairs(text: string): [string, string][] {
+  return (text || "")
+    .split(/\n(?=[^\n:]{2,80}:\s)/)
+    .map((line): [string, string] => {
+      const i = line.indexOf(":");
+      return i > 0 ? [line.slice(0, i).trim(), line.slice(i + 1).trim()] : ["", line.trim()];
+    })
+    .filter((p) => p[1]);
+}
+
+export function bulletLines(text: string): string[] {
+  return (text || "")
+    .split("\n")
+    .map((x) => x.replace(/^[-•*]\s*/, "").trim())
+    .filter(Boolean);
+}
+
+export function safeHttps(u: string | undefined): string | null {
+  return u && /^https:\/\/\S+$/i.test(u) ? u : null;
+}
