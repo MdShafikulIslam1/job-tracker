@@ -1,4 +1,4 @@
-id,job_id,date_applied,channel,organization,position,link,deadline,fee_bdt,payment_status,user_id_or_ref,resume_used,status,next_date,salary_range_in_post,form_fields_submitted,job_description,gaps_and_cautions,notes
+id,job_id,date_applied,channel,organization,position,link,deadline,fee_bdt,payment_status,user_id_or_ref,resume_used,status,next_date,salary_range_in_post,form_fields_submitted,job_description,gaps_and_cautions,notes,category
 20261129-bfs-swe,,2026-11-29,Company website,Bright Future Soft,Software Engineer,https://brightfuturesoft.com/careers/6b03055ca482669ea1d5b96b,Not stated,0,n/a,,full-stack (Shafikul_Full_stack_developer.pdf),applied,,"BDT 25,000 - 40,000 (negotiable)","Full Name: Md Shafikul Islam
 Email Address: mdshafikuli421@gmail.com
 Phone Number: +880 1974297726
@@ -50,7 +50,7 @@ Application Process
 - PHP / Laravel, MySQL and Bootstrap are listed in the post but not in my profile (they are options, not hard requirements).
 - OOP, data structures and software principles are asked for but not shown on my CV - revise before any technical interview.
 - Salary: asked 40,000 BDT, the top of their 25,000-40,000 range. Role is pitched at fresh graduate to junior level, so check if level and pay suit me before accepting.
-- Fit score: about 80/100. Eligibility: UNCERTAIN (degree subject).",Applied by user on company careers page.
+- Fit score: about 80/100. Eligibility: UNCERTAIN (degree subject).",Applied by user on company careers page.,tech
 20261129-zeuz-talentpool,,2026-11-29,Google Form,ZeuZ,Priority Talent Pool (general),https://docs.google.com/forms/d/e/1FAIpQLSeDnXokFbMA-xmnr3T8PmIpAgBLfasQU_5k9RGG--2wIGuzEA/viewform,Not stated,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,Not stated,"Full Name: Md. Shafikul Islam
 Active Email Address: mdshafikuli421@gmail.com
 Active Phone / WhatsApp Number: +8801974297726
@@ -73,7 +73,7 @@ Role
 - No specific position or job description; general talent pool for internal and client projects.","- No specific role or job description yet, so fit can't be scored. Wait for them to contact with a role.
 - The pool targets people affected by layoffs; I'm currently employed at LevelAxis. Be ready to explain why I'm looking.
 - Shared current salary (28000 BDT) and expected salary as Negotiable: decide a target number before any call.
-- Notice given as immediate while employed: check my real notice period at LevelAxis before accepting an offer.",Submitted by user. ZeuZ will reach out if a role matches.
+- Notice given as immediate while employed: check my real notice period at LevelAxis before accepting an offer.",Submitted by user. ZeuZ will reach out if a role matches.,tech
 20261129-kake-sfse,li-4491303236,2026-11-29,Company website (via LinkedIn),Kake,Senior Full Stack Engineer (Node/React) - Remote,https://kake.co/jobs/senior-full-stack-engineer-node-react-24d7dfc3858e,Not stated,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,"Competitive, paid in USD (not stated)","Full Name: Md. Shafikul Islam
 Email: mdshafikuli421@gmail.com
 Location: Bangladesh
@@ -109,7 +109,7 @@ Benefits
 - Pay in USD, fully remote, Better Me Fund","- Asks 5+ years; I have 3+. Senior title.
 - Needs 6-7 hours daily overlap with US Pacific time (late evening to early morning in Dhaka).
 - Contract; check pay and terms vs my LevelAxis job.
-- Fit about 60/100.",Submitted by AI assistant with user's approval. Confirmation page shown; check email for link to complete Kake profile.
+- Fit about 60/100.",Submitted by AI assistant with user's approval. Confirmation page shown; check email for link to complete Kake profile.,tech
 20261129-sheba-fsse,,2026-11-29,LinkedIn Easy Apply,Sheba Technologies Limited,Full-Stack Software Engineer (UI and Backend),https://www.linkedin.com/jobs/view/4490293766/,Not stated,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,Not stated,"Email: mdshafikuli421@gmail.com
 Phone: +880 1974297726
 Resume / CV: Shafikul_Full_Stack_Developer.pdf
@@ -124,7 +124,7 @@ Key Areas of Proficiency
 - DevOps: Docker, Kubernetes, GitHub Actions, OpenTelemetry
 - AI: product features on LLM APIs (Anthropic, OpenAI, Bedrock) and agent frameworks","- Golang, Kubernetes, OpenSearch/ClickHouse and OIDC/SSO providers not in my profile.
 - Salary entered 40000 BDT (form required a number); may be low for this role - be ready to negotiate.
-- On-site in Dhaka.",Submitted via LinkedIn Easy Apply by AI assistant with user's approval. Company follow unticked.
+- On-site in Dhaka.",Submitted via LinkedIn Easy Apply by AI assistant with user's approval. Company follow unticked.,tech
 20261129-fieldnation-staff,,2026-11-29,LinkedIn Easy Apply,Field Nation,Staff Software Engineer,https://www.linkedin.com/jobs/search/?keywords=Field%20Nation%20Staff%20Software%20Engineer,Not stated,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,Not stated,"Email: mdshafikuli421@gmail.com
 Phone: +880 1974297726
 Resume / CV: Shafikul_Full_Stack_Developer.pdf","Location: Dhaka, hybrid, full-time
@@ -142,7 +142,7 @@ Requirements
 - Legacy codebases: refactoring and sunsetting
 - Working with offshore teams a plus","- Asks 7+ years; I have 3+. Staff level - long shot.
 - PHP and Golang not in my profile.
-- Hybrid in Dhaka.",Submitted via LinkedIn Easy Apply by AI assistant with user's approval. Partial match accepted by user.
+- Hybrid in Dhaka.",Submitted via LinkedIn Easy Apply by AI assistant with user's approval. Partial match accepted by user.,tech
 20261129-altura-sfce,,2026-11-29,"Company website (Nodi, via LinkedIn)",Altura,Senior Full Stack & Cloud Engineer,https://app.nodi.global/jobs/public/f29fa099-1219-4562-95a6-57238b227792,Not stated,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,"USD 3,000 total for 12-week contract","Legal Name: Md. Shafikul Islam
 Email: mdshafikuli421@gmail.com
 Phone: +880 1974 297726
@@ -171,7 +171,7 @@ Contract Terms
 - 12 weeks, USD 3,000 total, paid 20/30/30/20 on milestones","- Asks 5+ years; I have 3+.
 - GCP and Terraform not in my profile (I use AWS).
 - Fixed USD 3,000 for 12 weeks of full-scope work - check whether it fits alongside LevelAxis.
-- Strong match on multi-tenant SaaS, RBAC, auth, React/TS/Node.",Submitted by AI assistant with user's approval. Confirmation shown; copy sent to email.
+- Strong match on multi-tenant SaaS, RBAC, auth, React/TS/Node.",Submitted by AI assistant with user's approval. Confirmation shown; copy sent to email.,tech
 20261129-nsl-sfse,,2026-11-29,Email,Next Solution Lab,Senior Full Stack Engineer,https://www.nextsolutionlab.com/jobdetails/18,Not stated,0,n/a,,full-stack (sent as senior_full_stack_engineer_3_shafikul.pdf),applied,,Negotiable depending on experience & skills,"To: recruit@nextsolutionlab.com
 Subject: Senior Full Stack Engineer – November 2026
 Attachment: senior_full_stack_engineer_3_shafikul.pdf (CV named as the post requires)
@@ -191,58 +191,58 @@ Benefits
 - Two festival bonuses, annual performance bonus, increment, paid leave, training, 2-day weekend, breakfast and subsidized lunch","- Asks 5+ years; I have 3+.
 - Python/FastAPI, GraphQL, Kubernetes, Terraform and message queues not in my profile.
 - Strong match: Next.js, NestJS, Prisma, PostgreSQL, MongoDB, Redis, JWT, AWS, Docker, AI integration.
-- On-site in Mirpur DOHS.",Applied by email from mdshafikuli421@gmail.com by AI assistant with user's approval; Gmail showed 'Message sent'.
+- On-site in Mirpur DOHS.",Applied by email from mdshafikuli421@gmail.com by AI assistant with user's approval; Gmail showed 'Message sent'.,tech
 20261129-indetechs-fs,bdjobs-1560870,2026-11-29,bdjobs,Indetechs Software Limited.,Mid Level Full Stack Software Engineer,https://bdjobs.com/h/details/1560870,26 Dec 2026,0,n/a,,bdjobs profile CV (custom CV upload unavailable),applied,,Negotiable,"Applied via bdjobs.com (logged in as Md Shafikul Islam)
 Contact: mdshafikuli421@gmail.com, 01974297726 (from bdjobs profile)
 Your Expected Salary (Monthly): 40000
 Resume: bdjobs profile CV
 Warning acknowledgement: ticked",Anywhere in Bangladesh; 3-5 years; age 22-30; BSc CSE preferred or equivalent practical experience. Full-stack role on production systems with real user traffic; strong communication; collaborative. Video CV encouraged.,"- Degree in CSE preferred; mine is Chemistry (equivalent experience accepted).
-- Good fit on years (3-5).",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.'
+- Good fit on years (3-5).",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.',tech
 20261129-nexdecade-fe,bdjobs-1560679,2026-11-29,bdjobs,Nexdecade Technology (Pvt.) Ltd,Frontend Developer,https://bdjobs.com/h/details/1560679,15 Dec 2026,0,n/a,,bdjobs profile CV (custom CV upload unavailable),applied,,Negotiable,"Applied via bdjobs.com (logged in as Md Shafikul Islam)
 Contact: mdshafikuli421@gmail.com, 01974297726 (from bdjobs profile)
 Your Expected Salary (Monthly): 40000
 Resume: bdjobs profile CV
 Warning acknowledgement: ticked","Dhaka; at least 3 years; age 22+; BSc CSE. HTML5, CSS3, JavaScript, TypeScript; React or Angular (maintain both); PHP and Node.js for backend integration.","- Angular and PHP not in my profile.
-- bdjobs warned 40000 is above their range; applied anyway.",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.'
+- bdjobs warned 40000 is above their range; applied anyway.",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.',tech
 20261129-volume9-fs,bdjobs-1553966,2026-11-29,bdjobs,Volume 9 OPC,Full Stack Developer - (Node.js / Android / iOS),https://bdjobs.com/h/details/1553966,09 Dec 2026,0,n/a,,bdjobs profile CV (custom CV upload unavailable),applied,,Negotiable,"Applied via bdjobs.com (logged in as Md Shafikul Islam)
 Contact: mdshafikuli421@gmail.com, 01974297726 (from bdjobs profile)
 Your Expected Salary (Monthly): 40000
 Resume: bdjobs profile CV
 Warning acknowledgement: ticked","Anywhere in Bangladesh, office-based; at least 2 years; age 18-50; BSc CSE. Node.js backend services and APIs, Android and iOS apps, React/Vue frontends, REST APIs, databases.","- Native Android/iOS development not in my profile.
-- bdjobs warned 40000 is above their range; applied anyway.",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.'
+- bdjobs warned 40000 is above their range; applied anyway.",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.',tech
 20261129-connected-fs,bdjobs-1559272,2026-11-29,bdjobs,Connected Limited,Full Stack Web Developer,https://bdjobs.com/h/details/1559272,22 Dec 2026,0,n/a,,bdjobs profile CV (custom CV upload unavailable),applied,,Negotiable,"Applied via bdjobs.com (logged in as Md Shafikul Islam)
 Contact: mdshafikuli421@gmail.com, 01974297726 (from bdjobs profile)
 Your Expected Salary (Monthly): 40000
 Resume: bdjobs profile CV
 Warning acknowledgement: ticked","Dhaka (Gulshan); 3-4 years; MSc/BSc/HSC in CS or related, or equivalent experience; IT-enabled service or software company background. Full-stack web development.","- Strong match on years and stack.
-- Degree subject differs (equivalent experience considered).",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.'
+- Degree subject differs (equivalent experience considered).",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.',tech
 20261129-aal-fs,bdjobs-1559198,2026-11-29,bdjobs,Advanced AI Lab Ltd.,"Product Engineer, Full-Stack",https://bdjobs.com/h/details/1559198,22 Dec 2026,0,n/a,,bdjobs profile CV (custom CV upload unavailable),applied,,Not stated,"Applied via bdjobs.com (logged in as Md Shafikul Islam)
 Contact: mdshafikuli421@gmail.com, 01974297726 (from bdjobs profile)
 Your Expected Salary (Monthly): 40000
 Resume: bdjobs profile CV
-Warning acknowledgement: ticked","Dhaka; 3-5 years; CS degree or equivalent practical experience. Full-stack on production apps; strong TypeScript with React plus Python or Node.js; SQL, APIs, cloud deployment; product sense; LLM API experience a plus.","- Very strong match (TypeScript, React, Node.js, SQL, LLM APIs).",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.' Also applied to their Back-End role.
+Warning acknowledgement: ticked","Dhaka; 3-5 years; CS degree or equivalent practical experience. Full-stack on production apps; strong TypeScript with React plus Python or Node.js; SQL, APIs, cloud deployment; product sense; LLM API experience a plus.","- Very strong match (TypeScript, React, Node.js, SQL, LLM APIs).",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.' Also applied to their Back-End role.,tech
 20261129-aal-be,bdjobs-1559184,2026-11-29,bdjobs,Advanced AI Lab Ltd.,"Product Engineer, Back-End",https://bdjobs.com/h/details/1559184,22 Dec 2026,0,n/a,,bdjobs profile CV (custom CV upload unavailable),applied,,Not stated,"Applied via bdjobs.com (logged in as Md Shafikul Islam)
 Contact: mdshafikuli421@gmail.com, 01974297726 (from bdjobs profile)
 Your Expected Salary (Monthly): 40000
 Resume: bdjobs profile CV
 Warning acknowledgement: ticked","Dhaka; 3-5 years; CS degree or equivalent. Back-end on production systems; Python, Go, Java or TypeScript (Node.js); relational and NoSQL, REST or GraphQL, message queues; cloud, Docker, CI/CD; LLM API integration a plus.","- Message queues and GraphQL not shown on my CV.
-- Strong match otherwise.",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.' Also applied to their Full-Stack role.
+- Strong match otherwise.",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.' Also applied to their Full-Stack role.,tech
 20261129-iconic-lead,bdjobs-1561401,2026-11-29,bdjobs,Iconic Unity Group,Lead Full Stack Engineer (Web & Mobile Architect),https://bdjobs.com/h/details/1561401,28 Dec 2026,0,n/a,,bdjobs profile CV (custom CV upload unavailable),applied,,Negotiable,"Applied via bdjobs.com (logged in as Md Shafikul Islam)
 Contact: mdshafikuli421@gmail.com, 01974297726 (from bdjobs profile)
 Your Expected Salary (Monthly): 40000
 Resume: bdjobs profile CV
 Warning acknowledgement: ticked","Dhaka (Motijheel); 3-5 years; age 24-45; male; BSc. Next.js 16+, React 19+, TypeScript, Tailwind, shadcn/ui, TanStack Query, Zustand, React Hook Form + Zod; Node.js, Express/NestJS backends; relational DB design and ORM; web and mobile architecture.","- Lead/architect title; mobile architecture not in my profile.
-- Stack is almost an exact match.",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.'
+- Stack is almost an exact match.",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.',tech
 20261129-ambala-fs,bdjobs-1555075,2026-11-29,bdjobs,Ambala IT,Full-Stack Software Developer,https://bdjobs.com/h/details/1555075,11 Dec 2026,0,n/a,,bdjobs profile CV (custom CV upload unavailable),applied,,Negotiable,"Applied via bdjobs.com (logged in as Md Shafikul Islam)
 Contact: mdshafikuli421@gmail.com, 01974297726 (from bdjobs profile)
 Your Expected Salary (Monthly): 40000
 Resume: bdjobs profile CV
-Warning acknowledgement: ticked",Dhaka; at least 2 years; BSc/MSc CSE or relevant; software company background. Strong React or Vue.js frontend; backend development; 4 vacancies.,- bdjobs warned 40000 is above their range; applied anyway.,Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.'
+Warning acknowledgement: ticked",Dhaka; at least 2 years; BSc/MSc CSE or relevant; software company background. Strong React or Vue.js frontend; backend development; 4 vacancies.,- bdjobs warned 40000 is above their range; applied anyway.,Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.',tech
 20261129-consultancy-fs,bdjobs-1554133,2026-11-29,bdjobs,A Reputed Consultancy Firm,Full-Stack Software Developer,https://bdjobs.com/h/details/1554133,09 Dec 2026,0,n/a,,bdjobs profile CV (custom CV upload unavailable),applied,,Not stated,"Applied via bdjobs.com (logged in as Md Shafikul Islam)
 Contact: mdshafikuli421@gmail.com, 01974297726 (from bdjobs profile)
 Your Expected Salary (Monthly): 40000
 Resume: bdjobs profile CV
-Warning acknowledgement: ticked",Anywhere in Bangladesh; 2-3 years; BSc CSE or relevant. Strong PHP and Laravel; frontend application development; web application development.,"- Main stack is PHP/Laravel, which I don't have. Partial match (user asked to apply anyway).",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.'
+Warning acknowledgement: ticked",Anywhere in Bangladesh; 2-3 years; BSc CSE or relevant. Strong PHP and Laravel; frontend application development; web application development.,"- Main stack is PHP/Laravel, which I don't have. Partial match (user asked to apply anyway).",Submitted by AI assistant with user's approval; bdjobs showed 'Congratulations! You have successfully submitted your application.',tech
 20261129-wpp-swd,li-4490293766-wpp,2026-11-29,"Company website (Greenhouse, via LinkedIn)",WPP Production,Senior Web Developer,https://www.wppproduction.com/careers/job/senior-web-developer-6269996004,Not stated,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,Not stated,"First Name: Md. Shafikul
 Last Name: Islam
 Email: mdshafikuli421@gmail.com
@@ -269,7 +269,7 @@ What You'll Need
 - Strong HTML5, CSS3, vanilla JS (ES6+), DOM, responsive layouts
 - Figma/PSD to pixel-perfect accessible UI; CSS/JS/GSAP animations","- Asks 5+ years; I have 3+ (they explicitly welcome fewer years with equivalent depth).
 - GSAP animations and pixel-perfect creative/email builds not shown on my CV.
-- LinkedIn rated profile as a good match.",First attempt needed an email verification code that expired; resubmitted and Greenhouse accepted without a code. Submitted by AI assistant with user's approval.
+- LinkedIn rated profile as a good match.",First attempt needed an email verification code that expired; resubmitted and Greenhouse accepted without a code. Submitted by AI assistant with user's approval.,tech
 20261129-optimizely-se2,,2026-11-29,"Company website (SmartRecruiters, via LinkedIn)",Optimizely,Software Engineer II,https://jobs.smartrecruiters.com/Optimizely/744000161100570-software-engineer-ii,Not stated,0,n/a,,full-stack (Shafikul_Full_Stack_Developer.pdf),applied,,Not stated,"First name: Md. Shafikul
 Last name: Islam
 Email / Confirm email: mdshafikuli421@gmail.com
@@ -295,4 +295,4 @@ Knowledge and Experience
 - Bachelor's degree (CS or engineering preferred) or equivalent work experience","- Good fit on years (2-5) and SaaS experience.
 - Their main stack is likely C#/.NET; mine is TypeScript/Node.js.
 - TDD/pair programming not shown on my CV.
-- Only LevelAxis was added as experience in the form; earlier jobs are on the attached CV.",User passed the SmartRecruiters CAPTCHA; AI assistant filled and submitted with user's approval. 'Application submitted!' shown; confirmation email to follow.
+- Only LevelAxis was added as experience in the form; earlier jobs are on the attached CV.",User passed the SmartRecruiters CAPTCHA; AI assistant filled and submitted with user's approval. 'Application submitted!' shown; confirmation email to follow.,tech
