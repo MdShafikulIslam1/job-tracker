@@ -19,6 +19,30 @@ export function statusKey(s: string | undefined): StatusKey {
   return v ? "closed" : "applied";
 }
 
+// Warnings / to-dos live in the sheet's "Warnings" tab (see AGENTS.md section 3.13).
+export const WARNINGS_CSV_URL =
+  process.env.NEXT_PUBLIC_WARNINGS_CSV_URL ||
+  `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&headers=1&sheet=Warnings`;
+
+export type Warning = Record<string, string>;
+export type Severity = "critical" | "warning" | "info";
+
+export function severityOf(w: Warning): Severity {
+  const s = (w.severity || "").toLowerCase().trim();
+  return s === "critical" || s === "info" ? s : "warning";
+}
+
+export async function fetchWarnings(): Promise<Warning[]> {
+  const res = await fetch(WARNINGS_CSV_URL, { cache: "no-store" });
+  if (!res.ok) return [];
+  const text = await res.text();
+  if (!/^﻿?"?id"?,/.test(text.trim())) return [];
+  const rank = { critical: 0, warning: 1, info: 2 };
+  return toApplications(text)
+    .filter((w) => (w.status || "open").toLowerCase().trim() !== "done")
+    .sort((a, b) => rank[severityOf(a)] - rank[severityOf(b)] || (a.due || "9").localeCompare(b.due || "9"));
+}
+
 // Daily application targets (see AGENTS.md section 3.11).
 export const DAILY_TARGET = { tech: 30, govt: 1 };
 
