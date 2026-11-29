@@ -9,6 +9,9 @@ import {
   bulletLines,
   categoryOf,
   fetchApplications,
+  fetchWarnings,
+  severityOf,
+  Warning,
   fieldPairs,
   safeHttps,
   statusKey,
@@ -37,6 +40,7 @@ function matchesDate(a: Application, f: DateFilter, picked: string): boolean {
 
 export default function Home() {
   const [apps, setApps] = useState<Application[]>([]);
+  const [warnings, setWarnings] = useState<Warning[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [loadedAt, setLoadedAt] = useState<Date | null>(null);
@@ -54,7 +58,9 @@ export default function Home() {
     setLoading(true);
     setError(null);
     try {
-      setApps(await fetchApplications());
+      const [a, w] = await Promise.all([fetchApplications(), fetchWarnings().catch(() => [])]);
+      setApps(a);
+      setWarnings(w);
       setLoadedAt(new Date());
     } catch (e) {
       setError(e instanceof Error ? e.message : "Could not load the sheet");
@@ -102,6 +108,8 @@ export default function Home() {
           </a>
         </div>
       </header>
+
+      {warnings.length > 0 && <Warnings items={warnings} />}
 
       <section className="today" aria-label="Today's target">
         <div className="today-head">
@@ -205,6 +213,72 @@ export default function Home() {
 
       {loadedAt && <p className="notice">Last loaded {loadedAt.toLocaleString()}</p>}
     </div>
+  );
+}
+
+const TYPE_LABEL: Record<string, string> = {
+  resume: "Resume",
+  profile: "Profile",
+  todo: "To do",
+  rule: "Rules",
+};
+
+function Warnings({ items }: { items: Warning[] }) {
+  const [type, setType] = useState("all");
+  const types = Array.from(new Set(items.map((w) => (w.type || "todo").toLowerCase())));
+  const shown = items.filter((w) => type === "all" || (w.type || "todo").toLowerCase() === type);
+  const critical = items.filter((w) => severityOf(w) === "critical").length;
+  return (
+    <details className="warnings" open>
+      <summary>
+        <span className="warn-icon" aria-hidden="true">!</span>
+        <span className="warn-title">
+          {items.length} warning{items.length === 1 ? "" : "s"} need attention
+        </span>
+        {critical > 0 && <span className="pill sev-critical">{critical} critical</span>}
+      </summary>
+      <div className="warn-body">
+        <div className="filters" role="group" aria-label="Filter warnings by type">
+          {["all", ...types].map((t) => (
+            <button key={t} type="button" className="chip" aria-pressed={type === t} onClick={() => setType(t)}>
+              {t === "all" ? "All" : TYPE_LABEL[t] || t}
+              {t !== "all" && ` (${items.filter((w) => (w.type || "todo").toLowerCase() === t).length})`}
+            </button>
+          ))}
+        </div>
+        <ul className="warn-list">
+          {shown.map((w) => {
+            const sev = severityOf(w);
+            const link = safeHttps(w.link);
+            return (
+              <li key={w.id} className={`warn sev-${sev}`}>
+                <div className="warn-head">
+                  <span className={`pill sev-${sev}`}>{sev}</span>
+                  <span className="warn-type">{TYPE_LABEL[(w.type || "").toLowerCase()] || w.type}</span>
+                  <b>{w.title}</b>
+                  {w.due && <span className="warn-due">Due {w.due}</span>}
+                </div>
+                {w.detail && <p>{w.detail}</p>}
+                {w.action && (
+                  <p className="warn-action">
+                    <strong>Fix:</strong> {w.action}
+                  </p>
+                )}
+                <div className="warn-foot">
+                  {link && (
+                    <a href={link} target="_blank" rel="noopener noreferrer">
+                      Open ↗
+                    </a>
+                  )}
+                  {w.related_app_ids && <span className="mono">{w.related_app_ids}</span>}
+                  <span className="mono">{w.id}</span>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </details>
   );
 }
 
