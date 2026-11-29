@@ -19,6 +19,29 @@ export function statusKey(s: string | undefined): StatusKey {
   return v ? "closed" : "applied";
 }
 
+// Daily application targets (see AGENTS.md section 3.11).
+export const DAILY_TARGET = { tech: 30, govt: 1 };
+
+export type Category = "tech" | "govt";
+
+// Category comes from the sheet's `category` column; older rows without it are guessed.
+export function categoryOf(a: Application): Category {
+  const c = (a.category || "").toLowerCase().trim();
+  if (c === "govt" || c === "government") return "govt";
+  if (c === "tech") return "tech";
+  return /teletalk|govt|government|ministry|directorate|bpsc|bangladesh bank/i.test(
+    `${a.channel} ${a.organization}`,
+  )
+    ? "govt"
+    : "tech";
+}
+
+// Today's date in Bangladesh time, as YYYY-MM-DD (matches the sheet's date_applied).
+export function todayDhaka(offsetDays = 0): string {
+  const d = new Date(Date.now() + offsetDays * 86400000);
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Dhaka" }).format(d);
+}
+
 export function parseCSV(text: string): string[][] {
   const out: string[][] = [];
   let row: string[] = [];
