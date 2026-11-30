@@ -221,6 +221,7 @@ const TYPE_LABEL: Record<string, string> = {
   profile: "Profile",
   todo: "To do",
   rule: "Rules",
+  habit: "Habits",
 };
 
 function Warnings({ items }: { items: Warning[] }) {
@@ -256,7 +257,16 @@ function Warnings({ items }: { items: Warning[] }) {
                   <span className={`pill sev-${sev}`}>{sev}</span>
                   <span className="warn-type">{TYPE_LABEL[(w.type || "").toLowerCase()] || w.type}</span>
                   <b>{w.title}</b>
-                  {w.due && <span className="warn-due">Due {w.due}</span>}
+                  {w.due &&
+                    (w.due < todayDhaka() ? (
+                      <span className="warn-due overdue">Overdue since {w.due}</span>
+                    ) : w.due === todayDhaka() ? (
+                      <span className="warn-due overdue">Due today</span>
+                    ) : (
+                      <span className="warn-due">Due {w.due}</span>
+                    ))}
+                  {w.cadence && <span className="warn-due">Every {w.cadence}</span>}
+                  {w.last_done && <span className="warn-due">Last done {w.last_done}</span>}
                 </div>
                 {w.detail && <p>{w.detail}</p>}
                 {w.action && (
